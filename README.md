@@ -23,9 +23,3 @@ Follow these steps to set up and run the project locally:
 - [Node.js](https://nodejs.org/) (version 14 or higher recommended)
 - [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/) package manager
 - A code editor (e.g., [VS Code](https://code.visualstudio.com/))
-
-### Steps
-1. **Clone the Repository** (if applicable):
-   ```bash
-   git clone <repository-url>
-   cd <project-directory>
